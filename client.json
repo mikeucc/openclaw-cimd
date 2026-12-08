@@ -1,5 +1,5 @@
 {
-  "client_id": "https://mikeuccgithub.io/openclaw-cimd/client.json",
+  "client_id": "https://mikeucc.github.io/openclaw-cimd/client.json",
   "client_name": "OpenClaw",
   "redirect_uris": [
     "http://127.0.0.1:8989/oauth/callback",
